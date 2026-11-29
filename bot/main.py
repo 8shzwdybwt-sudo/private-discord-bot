@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 from twilio.rest import Client
 from twilio.base.exceptions import TwilioRestException
 
-from bot import Database
+from bot.database import Database
 
 load_dotenv()
 logging.basicConfig(
